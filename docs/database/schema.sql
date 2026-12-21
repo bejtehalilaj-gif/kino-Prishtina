@@ -1,5 +1,4 @@
 -- MySQL 8.0.16+ / MariaDB me CHECK aktiv.
--- Krijo një databazë bosh në phpMyAdmin, zgjidhe dhe importo këtë skedar.
 CREATE TABLE kinemate (
   id INT PRIMARY KEY,
   emri VARCHAR(80) NOT NULL UNIQUE,
